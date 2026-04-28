@@ -1,0 +1,13 @@
+Hours,Sleep,ExpectedResult
+1,6,"fail"
+2,6,"fail"
+3,5,"fail"
+4,6,"fail"
+5,7,"pass"
+6,5,"pass"
+7,8,"pass"
+8,5,"pass"
+3,8,"fail"
+6,7,"pass"
+7,5,"pass"
+8,8,"pass"
